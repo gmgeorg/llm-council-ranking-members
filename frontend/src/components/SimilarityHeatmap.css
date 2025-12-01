@@ -1,0 +1,163 @@
+.similarity-heatmap {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: var(--color-secondary-bg);
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.heatmap-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 24px;
+}
+
+.heatmap-title {
+  margin: 0 0 8px 0;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.normalization-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  min-width: 240px;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle-checkbox {
+  position: relative;
+  width: 48px;
+  height: 24px;
+  appearance: none;
+  background: var(--color-border);
+  border-radius: 12px;
+  outline: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.toggle-checkbox:checked {
+  background: var(--color-accent-yellow);
+}
+
+.toggle-checkbox::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  background: var(--color-text-primary);
+  transition: transform 0.3s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.toggle-checkbox:checked::before {
+  transform: translateX(24px);
+  background: var(--color-primary-bg);
+}
+
+.toggle-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.toggle-description {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  text-align: right;
+  font-style: italic;
+}
+
+.visualization-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.viz-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.viz-subtitle {
+  margin: 0 0 8px 0;
+  color: var(--color-text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.chord-container {
+  height: 500px;
+  width: 100%;
+}
+
+.heatmap-container {
+  height: 500px;
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-primary-bg);
+}
+
+/* Make heatmap cell labels larger and bold */
+.heatmap-container text[text-anchor="middle"] {
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  fill: var(--color-text-primary) !important;
+}
+
+/* Heatmap axis labels - adapt to theme */
+.heatmap-container text {
+  fill: var(--color-text-primary) !important;
+}
+
+/* Two model similarity display */
+.two-model-similarity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 32px 24px;
+  background: var(--color-primary-bg);
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  font-size: 16px;
+}
+
+.two-model-similarity .model-name {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  font-family: "SF Mono", "Monaco", "Inconsolata", "Courier New", monospace;
+  font-size: 15px;
+}
+
+.two-model-similarity .similarity-arrow {
+  color: var(--color-accent-yellow);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.two-model-similarity .similarity-value {
+  color: var(--color-accent-orange);
+  font-weight: 700;
+  font-size: 17px;
+  margin-left: 8px;
+}

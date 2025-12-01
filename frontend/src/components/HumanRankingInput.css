@@ -1,0 +1,354 @@
+.human-ranking-input {
+  padding: 20px;
+  background: var(--color-secondary-bg);
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.ranking-instructions h4 {
+  margin: 0 0 8px 0;
+  color: var(--color-text-primary);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.ranking-instructions p {
+  margin: 0 0 16px 0;
+  color: var(--color-text-primary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.ranking-instructions li {
+  margin: 0 0 16px 0;
+  color: var(--color-text-primary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.mode-selector {
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mode-selector label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 10px 12px;
+  border-radius: 4px;
+  transition: background 0.2s;
+  color: var(--color-text-primary);
+  font-weight: 500;
+  border: 1px solid var(--color-border);
+}
+
+.mode-selector label:hover {
+  background: var(--color-hover);
+  border-color: var(--color-accent-orange);
+}
+
+.mode-selector input[type="radio"] {
+  cursor: pointer;
+}
+
+.anonymized-responses {
+  margin: 20px 0;
+}
+
+.anonymized-responses h5 {
+  margin: 0 0 12px 0;
+  color: var(--color-text-primary);
+}
+
+.anonymized-response-card {
+  background: var(--color-primary-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.response-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.response-header strong {
+  color: var(--color-text-primary);
+}
+
+.expand-button {
+  background: var(--color-secondary-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.expand-button:hover {
+  background: var(--color-hover);
+}
+
+.response-preview {
+  max-height: 60px;
+  overflow: hidden;
+  color: var(--color-text-secondary);
+}
+
+.response-preview.expanded {
+  max-height: none;
+  overflow: visible;
+}
+
+.response-preview p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Pairwise Mode */
+.pairwise-mode {
+  margin: 20px 0;
+}
+
+.pairwise-mode h5 {
+  margin: 0 0 12px 0;
+  color: var(--color-text-primary);
+}
+
+.pairwise-comparison {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: var(--color-primary-bg);
+  border-radius: 6px;
+}
+
+.pairwise-comparison select {
+  flex: 1;
+  padding: 8px;
+  background: var(--color-secondary-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.comparison-symbol {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--color-accent-orange);
+}
+
+.remove-comparison-button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.remove-comparison-button:hover {
+  background: #dc2626;
+}
+
+.add-comparison-button {
+  background: var(--color-secondary-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.add-comparison-button:hover {
+  background: var(--color-hover);
+}
+
+/* Full Ranking Mode */
+.full-ranking-mode {
+  margin: 20px 0;
+}
+
+.full-ranking-mode h5 {
+  margin: 0 0 12px 0;
+  color: var(--color-text-primary);
+}
+
+.ranked-items {
+  background: var(--color-primary-bg);
+  border: 1px dashed var(--color-border);
+  border-radius: 6px;
+  padding: 12px;
+  min-height: 100px;
+  margin-bottom: 16px;
+}
+
+.empty-ranking {
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin: 20px 0;
+}
+
+.ranked-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: var(--color-secondary-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  margin-bottom: 8px;
+  cursor: move;
+  transition: all 0.2s;
+}
+
+.ranked-item:hover {
+  background: var(--color-hover);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.rank-number {
+  font-weight: bold;
+  color: var(--color-accent-orange);
+  min-width: 30px;
+}
+
+.rank-label {
+  flex: 1;
+  color: var(--color-text-primary);
+}
+
+.remove-rank-button {
+  background: transparent;
+  color: var(--color-text-secondary);
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0 8px;
+}
+
+.remove-rank-button:hover {
+  color: #ef4444;
+}
+
+.unranked-items {
+  margin-top: 16px;
+}
+
+.unranked-items h6 {
+  margin: 0 0 8px 0;
+  color: var(--color-text-primary);
+  font-size: 0.9rem;
+}
+
+.add-to-ranking-button {
+  background: var(--color-secondary-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.add-to-ranking-button:hover {
+  background: var(--color-hover);
+}
+
+/* Rationale Section */
+.rationale-section {
+  margin: 20px 0;
+}
+
+.rationale-section h5 {
+  margin: 0 0 4px 0;
+  color: var(--color-text-primary);
+}
+
+.rationale-description {
+  margin: 0 0 8px 0;
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+}
+
+.rationale-textarea {
+  width: 100%;
+  padding: 10px;
+  background: var(--color-primary-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.rationale-textarea:focus {
+  outline: none;
+  border-color: var(--color-accent-orange);
+}
+
+/* Error and Submit */
+.ranking-error {
+  background: #ef4444;
+  color: white;
+  padding: 12px;
+  border-radius: 4px;
+  margin: 16px 0;
+}
+
+.submit-section {
+  margin-top: 30px;
+  padding: 20px;
+  background: var(--color-primary-bg);
+  border-radius: 8px;
+  border: 2px solid var(--color-accent-orange);
+  text-align: center;
+}
+
+.submit-section p {
+  margin: 0 0 16px 0;
+  color: var(--color-text-primary);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.submit-ranking-button {
+  background: #ffc300;
+  color: #1a1a1a;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(255, 195, 0, 0.3);
+  transition: all 0.2s;
+}
+
+.submit-ranking-button:hover:not(:disabled) {
+  background: #ffd633;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 195, 0, 0.5);
+}
+
+.submit-ranking-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

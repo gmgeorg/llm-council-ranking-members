@@ -1,0 +1,104 @@
+.pl-rankings {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: var(--color-secondary-bg);
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.pl-rankings h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: var(--color-text-primary);
+}
+
+.pl-rankings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-primary-bg);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.pl-rankings-table thead {
+  background-color: var(--color-accent-yellow);
+  color: var(--color-primary-bg);
+}
+
+.pl-rankings-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.pl-rankings-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 14px;
+}
+
+.pl-rankings-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.pl-rankings-table tbody tr:hover {
+  background-color: var(--color-hover);
+}
+
+.rank-cell {
+  font-weight: 600;
+  color: var(--color-accent-yellow);
+  width: 60px;
+}
+
+.model-cell {
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.strength-cell {
+  font-family: "Monaco", "Menlo", "Courier New", monospace;
+  color: var(--color-accent-orange);
+  font-weight: 500;
+}
+
+.log-strength-cell {
+  font-family: "Monaco", "Menlo", "Courier New", monospace;
+  color: var(--color-text-secondary);
+}
+
+.probability-cell {
+  font-family: "Monaco", "Menlo", "Courier New", monospace;
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.count-cell {
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.pl-rankings .stage-description {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.pl-chart-container {
+  background-color: var(--color-primary-bg);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--color-border);
+}
+
+.pl-chart-container h5 {
+  margin: 0 0 15px 0;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}

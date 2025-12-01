@@ -1,0 +1,25 @@
+.stage3 {
+  background: var(--color-secondary-bg);
+  border-color: var(--color-accent-orange);
+}
+
+.final-response {
+  background: var(--color-primary-bg);
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid var(--color-accent-orange);
+}
+
+.chair-label {
+  color: var(--color-accent-orange);
+  font-size: 12px;
+  font-family: monospace;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.final-text {
+  color: var(--color-text-primary);
+  line-height: 1.7;
+  font-size: 15px;
+}

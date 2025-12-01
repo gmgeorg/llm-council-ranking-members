@@ -1,0 +1,21 @@
+# Markdownlint configuration
+# See https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+
+# Disable line length rule (too strict for long links and badges)
+MD013: false
+
+# Allow duplicate headings (we have "Tech Stack" in both sections)
+MD024:
+  siblings_only: true
+
+# Allow blank lines in blockquotes (prettier formatting)
+MD028: false
+
+# Allow inline HTML (for <sub> tags and other HTML elements)
+MD033: false
+
+# Allow emphasis as heading (for **Option 1:** style headings)
+MD036: false
+
+# Allow first line in file to be other than heading
+MD041: false
